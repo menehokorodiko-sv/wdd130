@@ -61,6 +61,7 @@ article {
     opacity: 0.8;
     background-color: var(--primary-color);
     color: #fff;
+    left: 0;
 }
 
 .hero article {
