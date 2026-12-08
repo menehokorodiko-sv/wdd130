@@ -453,3 +453,44 @@ nav a {
         grid-template-columns: 1fr;
     }
 }
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.trip-grid article {
+    background-color: #f3f0e6;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.trip-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.trip-table {
+    padding: 30px;
+}
+
+.trip-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.trip-table th,
+.trip-table td {
+    border: 1px solid #999;
+    padding: 12px;
+    text-align: center;
+}
+
+@media screen and (max-width:600px) {
+    .trip-grid {
+        grid-template-columns: 1fr;
+    }
+}
